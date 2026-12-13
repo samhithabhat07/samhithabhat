@@ -1,4 +1,4 @@
-# Hi, I'm Samhitha Bhat! 👋
+# Hi, I'm Samhitha Bhat!
 
 ### BCA Student | Aspiring Software Developer | UI/UX Enthusiast
 
