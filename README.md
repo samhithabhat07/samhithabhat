@@ -41,7 +41,7 @@ I'm passionate about technology, software development, problem-solving, and crea
 
 - LinkedIn: https://www.linkedin.com/in/samhithabhat07
 - Gmail: samhithabhat04@gmail.com
-- GitHub: https://github.com/samhithabhat
+- GitHub: https://github.com/samhithabhat07
 
 ---
 
